@@ -1,0 +1,8 @@
+# Install the CUDA-enabled torch and torchvision wheels first (README).
+numpy==2.2.6
+scipy==1.15.3
+Pillow==12.1.1
+pycocotools==2.0.11
+fvcore==0.1.5.post20221221
+yacs==0.1.8
+opencv-python==4.13.0.92

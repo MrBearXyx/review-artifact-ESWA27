@@ -1,0 +1,7 @@
+# Sources and attribution
+
+BADR adapts the PyTorch implementation of DiffusionDet by Shoufa Chen, Peize Sun, Yibing Song and Ping Luo (ICCV 2023). The inherited code and its adaptations include the detector, dynamic head, costs and matching, data mapper, training loop, EMA, and utilities. The upstream repository identifies its license as Creative Commons Attribution–NonCommercial 4.0 International. Its copyright notices are retained in the source. The verbatim license is in [licenses/DiffusionDet-CC-BY-NC-4.0.txt](licenses/DiffusionDet-CC-BY-NC-4.0.txt). [Original DiffusionDet repository](https://github.com/ShoufaChen/DiffusionDet).
+
+The BADR research changes include BOX-POS, the DNPOS training branch, deterministic initialization and sampling, the matching fix and the evaluation protocol. Public packaging replaces the original server-specific dataset registration with manifest-only registration, excludes inactive model families and supplies portable configurations, split fingerprints and data/evaluation tools. Bytes of public training logs and newly generated checkpoints can differ after relocation. Archived checkpoint hashes identify the original artifacts.
+
+Detectron2, PyTorch, torchvision and other separately installed packages retain their own licenses. Classroom datasets and pretrained or trained weights are obtained separately under their respective terms. The upstream license file documents the DiffusionDet terms. No additional license grant for the authors' independently written material is specified here.

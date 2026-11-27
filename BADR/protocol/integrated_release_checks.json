@@ -1,0 +1,48 @@
+{
+  "environment": {
+    "torch": "2.4.1+cu124",
+    "detectron2": "0.6"
+  },
+  "single_image_regression": {
+    "device": "cuda",
+    "seed": 17,
+    "checkpoint_formats": [
+      "original dev-best training checkpoint",
+      "exported EMA weights"
+    ],
+    "reference": "corresponding image in the archived full held-out pool prediction file",
+    "images": [
+      {
+        "dataset": "ccnu",
+        "image_id": 16,
+        "detections": 87
+      },
+      {
+        "dataset": "scb",
+        "image_id": 4,
+        "detections": 97
+      }
+    ],
+    "category_or_order_mismatches": 0,
+    "max_abs_score_difference": 0.0,
+    "max_abs_box_coordinate_difference_pixels": 0.0
+  },
+  "training_smoke": {
+    "dataset": "ccnu",
+    "device": "cpu",
+    "updates": 2,
+    "train_images": 4,
+    "dev_images": 2,
+    "batch_size": 1,
+    "resize_short_edge": 224,
+    "resize_max_edge": 384,
+    "num_proposals": 500,
+    "num_heads": 6,
+    "num_dnpos_queries": 100,
+    "finite_main_and_auxiliary_losses": true,
+    "best_iteration_zero_based": 0,
+    "best_dev_COCO_AP": 0.0,
+    "independent_dev_COCO_AP": 0.0,
+    "scope": "Wiring, backward pass, optimization, EMA selection and reload at reduced resolution. The tiny split has no bearing on benchmark accuracy."
+  }
+}

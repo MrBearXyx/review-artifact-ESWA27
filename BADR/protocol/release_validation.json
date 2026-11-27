@@ -1,0 +1,37 @@
+{
+  "scope": "Release validation using existing seed-17 full BADR EMA checkpoints; no fresh training",
+  "images_verified": 27421,
+  "archive_training_source_sha256": "bc9641a3b210abeeaee7bf2c5b1486e245be37207805b598e0f33f5f0fbe9298",
+  "scb_rebuilt_seed17_common_tensor_sha256": "72b5f54db3e64b3ce2fefe925d03c642f7380314f9a4f6ac2cbe4036dfcb296c",
+  "data_reconstruction": "Every original image file and its ordered boxes verified against frozen fingerprints before held-out inference",
+  "pool_evaluations": {
+    "ccnu": {
+      "full_pool": 1667,
+      "reported_test": 303,
+      "checkpoint_sha256": "8e0615629b9ed4a3b1f5f342774abff699978dd1facde5711bfcdce66162f224",
+      "full_pool_predictions_sha256": "cbfab907046488633ac29038f166b74403ff157b649ffc307c7aa0b5f1ffc8fe",
+      "metrics": {
+        "AP": 46.40138638140728,
+        "AP50": 78.8346473548382,
+        "AP75": 50.40528219410072,
+        "APs": 26.74564972346668,
+        "APm": 47.55329057717639,
+        "APl": 54.84612325025514
+      }
+    },
+    "scb": {
+      "full_pool": 2446,
+      "reported_test": 465,
+      "checkpoint_sha256": "7344ba865d7f8bd00190f9db189a4b8141a1c5e957358f83219c666a2942bfd8",
+      "full_pool_predictions_sha256": "8b4e98656507d8bec60d0ae968db5a4d0df4e992ad728f91529dd363df977977",
+      "metrics": {
+        "AP": 47.51519230711772,
+        "AP50": 56.24288234805432,
+        "AP75": 50.70312467436439,
+        "APs": 19.646846818132204,
+        "APm": 44.961612925595496,
+        "APl": 47.2613823619529
+      }
+    }
+  }
+}

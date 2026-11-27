@@ -1,0 +1,20 @@
+{
+  "ccnu": {
+    "seed": 17,
+    "configuration": "configs/ccnu_full.yaml",
+    "file": "ccnu_badr_s17_ema.pth",
+    "source_best_checkpoint_sha256": "8e0615629b9ed4a3b1f5f342774abff699978dd1facde5711bfcdce66162f224",
+    "export_sha256": "12b5a3d6ab6f07b45a4c974c00cee57b8b84c5e3591265777a65af816ec1863c",
+    "bytes": 450974850,
+    "ema_tensors": 629
+  },
+  "scb": {
+    "seed": 17,
+    "configuration": "configs/scb_full.yaml",
+    "file": "scb_badr_s17_ema.pth",
+    "source_best_checkpoint_sha256": "7344ba865d7f8bd00190f9db189a4b8141a1c5e957358f83219c666a2942bfd8",
+    "export_sha256": "02afedc2788dc785b17e1539586f96662c3f8c8eb6ea00ebcf65710a13ffe035",
+    "bytes": 450999177,
+    "ema_tensors": 629
+  }
+}

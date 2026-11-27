@@ -1,0 +1,102 @@
+{
+  "ccnu": [
+    {
+      "id": 1,
+      "name": "r_head"
+    },
+    {
+      "id": 2,
+      "name": "l_head"
+    },
+    {
+      "id": 3,
+      "name": "s_r_head"
+    },
+    {
+      "id": 4,
+      "name": "other"
+    },
+    {
+      "id": 5,
+      "name": "stu_stand"
+    },
+    {
+      "id": 6,
+      "name": "tea_stand"
+    },
+    {
+      "id": 7,
+      "name": "n_table"
+    },
+    {
+      "id": 8,
+      "name": "high_hand"
+    },
+    {
+      "id": 9,
+      "name": "hand"
+    },
+    {
+      "id": 10,
+      "name": "BB_writing"
+    }
+  ],
+  "scb": [
+    {
+      "id": 1,
+      "name": "discuss"
+    },
+    {
+      "id": 2,
+      "name": "hand-raising"
+    },
+    {
+      "id": 3,
+      "name": "read"
+    },
+    {
+      "id": 4,
+      "name": "write"
+    },
+    {
+      "id": 5,
+      "name": "guide"
+    },
+    {
+      "id": 6,
+      "name": "answer"
+    },
+    {
+      "id": 7,
+      "name": "On-stage interaction"
+    },
+    {
+      "id": 8,
+      "name": "blackboard-writing"
+    },
+    {
+      "id": 9,
+      "name": "teacher"
+    },
+    {
+      "id": 10,
+      "name": "stand"
+    },
+    {
+      "id": 11,
+      "name": "screen"
+    },
+    {
+      "id": 12,
+      "name": "blackBoard"
+    },
+    {
+      "id": 13,
+      "name": "BowHead"
+    },
+    {
+      "id": 14,
+      "name": "TurnHead"
+    }
+  ]
+}
